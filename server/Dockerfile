@@ -1,5 +1,7 @@
 # Build stage
 FROM oven/bun:alpine AS builder
+ARG VITE_GOOGLE_CLIENT_ID
+ENV VITE_GOOGLE_CLIENT_ID=$VITE_GOOGLE_CLIENT_ID
 WORKDIR /app
 COPY package.json ./
 RUN bun install
