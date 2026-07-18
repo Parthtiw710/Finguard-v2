@@ -1,0 +1,90 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+@theme {
+  --color-indigo-50: #eeedf9;
+  --color-indigo-100: #dcdaf1;
+  --color-indigo-200: #b9b5e4;
+  --color-indigo-300: #9690d7;
+  --color-indigo-400: #736bca;
+  --color-indigo-500: #3633bc;
+  --color-indigo-600: #2e2a9e;
+  --color-indigo-700: #262280;
+  --color-indigo-800: #1e1b62;
+  --color-indigo-900: #161344;
+  --color-indigo-950: #0e0c26;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-accent: #3633bc;
+}
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #0F0F10;
+  --surface: #F8F9FA;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0F0F10;
+    --foreground: #FFFFFF;
+    --surface: #000000;
+  }
+}
+
+@layer components {
+  .tabs-icon {
+    @apply items-center justify-center;
+    width: 55px;
+    height: 55px;
+  }
+
+  .tabs-pill {
+    @apply items-center justify-center rounded-full bg-transparent;
+    width: 55px;
+    height: 55px;
+  }
+
+  .tabs-active {
+    background-color: rgba(234, 122, 83, 0.2);
+    border: 1.5px solid #ea7a53;
+    box-shadow: 0 0 15px rgba(234, 122, 83, 0.4);
+  }
+
+  .tabs-glyph {
+    @apply w-8 h-8;
+  }
+
+  .card {
+    background-color: var(--color-surface);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #b9b5e4;
+  }
+
+  .card-dark {
+    background-color: #1e1b62;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #262280;
+  }
+
+  .card-title {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: var(--color-foreground);
+    margin-bottom: 0.5rem;
+  }
+
+  .card-text {
+    color: var(--color-foreground);
+    opacity: 0.75;
+  }
+}
