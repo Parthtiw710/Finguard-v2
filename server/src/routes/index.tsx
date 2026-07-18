@@ -7,7 +7,7 @@ import { loadSession } from '../components/Header'
 
 import { CloudModal } from '../components/CloudModal'
 
-const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID || ''
+const GOOGLE_CLIENT_ID = '773898027189-825ivu81ta3hf5rtn8i6bvgf231os358.apps.googleusercontent.com'
 
 /**
  * App.tsx — lean shell.
